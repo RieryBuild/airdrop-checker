@@ -1,0 +1,11 @@
+{
+  "name": "airdrop-checker",
+  "version": "1.0.0",
+  "description": "Airdrop checker CLI: multi-chain wallet activity, airdrop eligibility signals and sybil-risk flags for any EVM wallet, no API key",
+  "main": "src/check.js",
+  "bin": { "airdrop-checker": "src/cli.js" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["airdrop", "airdrop-checker", "wallet-checker", "eligibility", "sybil", "ethereum", "base", "arbitrum", "evm", "web3"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
